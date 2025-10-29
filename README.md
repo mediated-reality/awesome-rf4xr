@@ -105,7 +105,7 @@ We categorize the papers into nine main themes that are crucial for advancing RF
 - 🔬 **Semantics-Controlled Gaussian Splatting for Outdoor Scene Reconstruction and Rendering** (VR 2025) [Paper](https://arxiv.org/abs/2409.15959) 
 - 🔬 **PaletteGaussian: 3D Photorealistic Color Editing with Gaussian Splatting** (ISMAR 2024) [Paper](https://ieeexplore.ieee.org/document/10765418)  
 - ⭐ **DimSplat: A Real-Time Diminished Reality System** (VRW 2025) [Paper](https://ieeexplore.ieee.org/document/10972426)  
-- ⭐ **GaussianShopVR: Facilitating Immersive 3D Authoring** (VRW 2025) [Paper](https://ieeexplore.ieee.org/document/10972484)  
+- ⭐ **GaussianShopVR: Facilitating Immersive 3D Authoring** (UIST 2025) [Paper](https://dl.acm.org/doi/10.1145/3746059.3747803) / [Code](https://github.com/CISLab-HKUST/GaussianShopVR) / [Project](https://cislab.hkust-gz.edu.cn/projects/gaussianshopvr/)
 - ⭐ **LIVE-GS: LLM Powers Interactive VR by Enhancing Gaussian Splatting** (VRW 2025) [Paper](https://arxiv.org/abs/2412.09176)  
 - ⭐ **A Real-time Method for Inserting Virtual Objects into Neural Radiance Fields** (TVCG 2024) [Paper](https://ieeexplore.ieee.org/document/10584300)  
 - ⭐ **VOODOO 3D: Volumetric Portrait Disentanglement for One-Shot 3D Head Reenactment** (CVPR 2024) 🔓 [Paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10657513) / [Project](https://p0lyfish.github.io/voodoo3d/)  
